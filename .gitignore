@@ -2,9 +2,11 @@
 traces/
 demo3/
 *.png
-models/
+models/*
+!models/android_ui_detection_yolov8/
 
 .context/
 __pycache__/
 *.pyc
 ocr_output/
+PROMPT.md
