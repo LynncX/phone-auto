@@ -1,0 +1,17 @@
+{
+ "model": "advnt",
+ "image": "qq-daka-after-view.jpg",
+ "n": 1,
+ "boxes": [
+  {
+   "cls": "ios_clear_search",
+   "conf": 0.26,
+   "xyxy": [
+    597.0779418945312,
+    603.724609375,
+    640.8297729492188,
+    646.869140625
+   ]
+  }
+ ]
+}

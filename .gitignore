@@ -1,0 +1,10 @@
+# 隐私数据: 手机截图/识别状态(a11y 含个人信息)/录制数据一律不入库
+traces/
+demo3/
+*.png
+models/
+
+.context/
+__pycache__/
+*.pyc
+ocr_output/

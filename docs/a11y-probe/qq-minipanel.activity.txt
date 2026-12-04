@@ -1,0 +1,1 @@
+  mCurrentFocus=Window{4859c75 u0 com.tencent.mobileqq/com.tencent.mobileqq.activity.SplashActivity type=1 }
